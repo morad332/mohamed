@@ -1,0 +1,8 @@
+{
+  "appId": "sy.nasrallah.lawoffice",
+  "appName": "مكتب المحامي",
+  "webDir": "www",
+  "backgroundColor": "#070d1f",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false }
+}
